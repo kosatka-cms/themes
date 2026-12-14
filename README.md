@@ -68,6 +68,21 @@ clients; an accent colour. Comes with a demo site.
 app theme add https://github.com/kosatka-cms/kosatka-theme-keel
 ```
 
+### [Playbill](https://github.com/kosatka-cms/kosatka-theme-playbill)
+
+[![Playbill](https://raw.githubusercontent.com/kosatka-cms/kosatka-theme-playbill/main/static/screenshot.jpg)](https://github.com/kosatka-cms/kosatka-theme-playbill)
+
+A venue's site - a theatre, a club, a museum, a festival - as a poster
+column: events as posters with a tear-off tab per date, a programme by
+days with giant numerals, exhibitions in their own colours, an archive
+of torn posters, halls with a request form. Comes with a demo site.
+
+`light` `colourful` `events` `venue` `theatre` `museum` `posters` `responsive`
+
+```bash
+app theme add https://github.com/kosatka-cms/kosatka-theme-playbill
+```
+
 ### [Respawn](https://github.com/kosatka-cms/kosatka-theme-respawn)
 
 [![Respawn](https://raw.githubusercontent.com/kosatka-cms/kosatka-theme-respawn/main/static/screenshot.jpg)](https://github.com/kosatka-cms/kosatka-theme-respawn)
