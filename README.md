@@ -11,6 +11,22 @@ Each theme lives in a repository of its own; this one only lists them.
 
 ## The themes
 
+### [New Address](https://github.com/kosatka-cms/kosatka-theme-address)
+
+[![New Address](https://raw.githubusercontent.com/kosatka-cms/kosatka-theme-address/main/static/screenshot.jpg)](https://github.com/kosatka-cms/kosatka-theme-address)
+
+An estate agency's site - flats and houses to buy and to rent: a street
+of the houses on sale drawn from their listings with price tags and a
+price slider, listings with enamel address plates and the house drawn
+small, a map with the prices, a listing's page with its plan, the other
+flats of the house and a viewing form. Comes with a demo site.
+
+`dark` `real-estate` `catalogue` `listings` `agency` `map` `responsive`
+
+```bash
+app theme add https://github.com/kosatka-cms/kosatka-theme-address
+```
+
 ### [C64](https://github.com/kosatka-cms/kosatka-theme-c64)
 
 [![C64](https://raw.githubusercontent.com/kosatka-cms/kosatka-theme-c64/main/static/screenshot.jpg)](https://github.com/kosatka-cms/kosatka-theme-c64)
@@ -126,6 +142,22 @@ contents of a long text, colour palettes, a dark and a light scheme.
 
 ```bash
 app theme add https://github.com/kosatka-cms/kosatka-theme-terminal
+```
+
+### [Workbench](https://github.com/kosatka-cms/kosatka-theme-workbench)
+
+[![Workbench](https://raw.githubusercontent.com/kosatka-cms/kosatka-theme-workbench/main/static/screenshot.jpg)](https://github.com/kosatka-cms/kosatka-theme-workbench)
+
+A workshop's catalogue without a cart - furniture made to order or in
+stock: the pieces in a line at true scale beside a person, filters with
+the number of pieces and the woods' swatches, a piece's page with its
+drawings and dimensions, its other sizes and finishes and an order form.
+Comes with a demo site in English and Russian.
+
+`light` `catalogue` `shop` `furniture` `workshop` `made-to-order` `responsive`
+
+```bash
+app theme add https://github.com/kosatka-cms/kosatka-theme-workbench
 ```
 
 Then commit `themes/` and choose the theme on *Appearance*. Each theme's
